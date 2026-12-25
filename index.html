@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,"><title>Dune: Part Three | Inside Shai-Hulud</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="preload" href="/maw.png" as="image">
+</head>
+<body>
+<div id="world"></div><div id="shade"></div>
+<header>
+<button id="menu"><svg viewBox="0 0 30 16"><path d="M0 4h30M0 12h30"/></svg>Menu</button>
+<button id="sound" aria-pressed="false"><span>Sound off</span><i aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></i></button>
+</header>
+<main>
+<section>
+<div class="credit">A film by Denis Villeneuve</div>
+<h1 aria-label="Dune: Part Three">
+<svg viewBox="0 0 710 103" aria-hidden="true">
+<path stroke-width="7" d="M4 4a47.5 47.5 0 0 1 0 95M191 51.5a47.5 47.5 0 0 0 95 0M424 51.5a47.5 47.5 0 0 1 95 0M706 4a47.5 47.5 0 0 0 0 95"/>
+<circle cx="706" cy="51.5" r="4" fill="currentColor" stroke="none"/>
+</svg>
+<span>Part Three</span></h1>
+<a class="trailer" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=Ycfws22aNhA"><svg viewBox="0 0 12 14"><path fill="currentColor" stroke="none" d="M1 1L11 7 1 13Z"/></svg>Watch trailer</a>
+</section>
+<section hidden><div class="credit">Inside Shai-Hulud</div><h2>The Descent</h2><p>Deep beneath the sands of Arrakis, the great worm carries the secret of the spice.</p></section>
+<section hidden><div class="credit">Dune &nbsp; / &nbsp; Part Three</div><h2>The Emperor</h2><p>Paul Atreides rules the Imperium. Now he must face the cost of his reign.</p></section>
+<section hidden><div class="credit">Now in cinemas and IMAX</div><h2>Dune: Part Three</h2></section>
+</main>
+<footer>
+<button id="progress" aria-label="Choose chapter"><strong>01</strong><span></span>04</button>
+<button id="next"><span>Scroll to enter</span><svg viewBox="0 0 32 36"><path d="M16 1V32M7 23l9 9 9-9"/></svg></button>
+<button id="full" aria-label="Enter fullscreen"><svg viewBox="0 0 24 24"><path d="M1 8V1H8M16 1H23V8M23 16V23H16M8 23H1V16"/></svg></button>
+</footer>
+<dialog>
+<button id="close">Close <svg viewBox="0 0 24 24"><path d="M3 3L21 21M21 3L3 21"/></svg></button>
+<nav aria-label="Chapters"><button>The Maw</button><button>The Descent</button><button>The Emperor</button><button>Arrakis</button></nav>
+</dialog>
+<script type="module" src="/main.js"></script>
+</body></html>
